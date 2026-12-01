@@ -1,13 +1,147 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thank you | NV Cleaning Services</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Obrigado | NV Cleaning Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .ty-main{min-height:calc(100vh - 12rem);display:grid;align-items:center;padding-block:clamp(1.5rem,5vw,3.5rem)}
+  .ty-card{
+    max-width:640px;
+    margin:0 auto;
+    padding:clamp(1.75rem,5vw,3.25rem);
+    background:#fff;
+    border:1px solid var(--rule);
+    border-radius:1.75rem;
+    text-align:center;
+  }
+  .ty-check{
+    display:grid;place-items:center;
+    width:4.5rem;height:4.5rem;margin:0 auto 1.5rem;
+    border-radius:50%;
+    background:var(--pill);
+    color:var(--olive);
+  }
+  .ty-check svg{width:2rem;height:2rem}
+  .ty-title{
+    margin:0 0 .75rem;
+    max-width:none;
+    font:500 clamp(2rem,6vw,2.75rem)/1.1 "Playfair Display",Georgia,serif;
+    letter-spacing:-.04em;
+    color:var(--ink);
+  }
+  .ty-lead{
+    margin:0 auto;
+    max-width:44ch;
+    font-size:1.1rem;
+    line-height:1.6;
+    color:#4a4560;
+  }
+  .ty-next{
+    margin:2rem 0 0;
+    padding:1.5rem 0 0;
+    border-top:1px solid var(--rule);
+    list-style:none;
+    display:grid;
+    gap:1rem;
+    text-align:left;
+  }
+  .ty-next li{display:grid;grid-template-columns:2rem 1fr;gap:.9rem;align-items:start}
+  .ty-num{
+    display:grid;place-items:center;
+    width:2rem;height:2rem;
+    border-radius:50%;
+    background:var(--olive);
+    color:#fff;
+    font-size:.9rem;
+    font-weight:600;
+  }
+  .ty-next strong{display:block;font-weight:600;color:var(--ink)}
+  .ty-next span{display:block;font-size:.98rem;color:#5a5570}
+  .ty-actions{
+    margin-top:2rem;
+    display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center;
+  }
+  .ty-link{
+    display:inline-block;
+    padding:1rem 2.2rem;
+    border-radius:999px;
+    background:var(--pill);
+    color:var(--olive);
+    font-size:1.15rem;
+    font-weight:500;
+    transition:background .15s;
+  }
+  .ty-link:hover{background:#e4dbf8}
+  .ty-foot{
+    padding-block:1.5rem 2rem;
+    text-align:center;
+    font-size:.9rem;
+    color:#6a6580;
+  }
+  .ty-foot p{margin:0}
+  @media (max-width:600px){
+    .ty-actions{flex-direction:column}
+    .ty-actions .btn,.ty-actions .ty-link{display:block;text-align:center;white-space:normal;padding:1rem 1.5rem;font-size:1.05rem}
+  }
+</style>
 </head>
 <body>
-  <h1>Thank you!</h1>
-  <p>We received your request and will get back to you soon.</p>
-  <a href="/">Back to the website</a>
+
+<header class="wrap top">
+  <a class="logo" href="/">
+    <img src="Imagem/nv-cleaning-logo.png" alt="NV Cleaning Services" width="389" height="382">
+  </a>
+  <a class="btn top-cta" href="tel:+17747077886">Ligue (774) 707-7886</a>
+</header>
+
+<main class="wrap ty-main">
+  <section class="ty-card" aria-labelledby="ty-title">
+    <div class="ty-check" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    </div>
+
+    <h1 class="ty-title" id="ty-title">Obrigado!</h1>
+    <p class="ty-lead">Recebemos seu pedido e entraremos em contato em breve, normalmente em até um dia útil.</p>
+
+    <ol class="ty-next">
+      <li>
+        <span class="ty-num" aria-hidden="true">1</span>
+        <div>
+          <strong>Analisamos seu pedido</strong>
+          <span>Nossa equipe analisa as informações enviadas e prepara o seu orçamento.</span>
+        </div>
+      </li>
+      <li>
+        <span class="ty-num" aria-hidden="true">2</span>
+        <div>
+          <strong>Entramos em contato</strong>
+          <span>Falamos com você por telefone ou e-mail para confirmar os detalhes e o agendamento.</span>
+        </div>
+      </li>
+    </ol>
+
+    <div class="ty-actions">
+      <a class="btn" href="/">Voltar ao site</a>
+      <a class="ty-link" href="sms:+17747077886">Enviar mensagem de texto</a>
+    </div>
+  </section>
+</main>
+
+<footer class="ty-foot">
+  <p>Segunda a sábado, das 8h às 18h · <a href="mailto:nvcleaning2@gmail.com">nvcleaning2@gmail.com</a></p>
+  <p>© <span id="year">2026</span> NV Cleaning Services. Todos os direitos reservados.</p>
+</footer>
+
+<script>
+  var y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+</script>
+
 </body>
 </html>
