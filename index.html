@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nv Cleaning</title>
+<meta name="description" content="Reliable house cleaning in Boston, Newton, Wellesley and nearby areas. Standard, deep, move-out and office cleaning. Get a free quote today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;1,600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="app.js" defer></script>
+
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="logo" href="#top" id="top">
+    <img src="Imagem/nv-cleaning-logo.png" alt="NV Cleaning Services" width="389" height="382">
+  </a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span></button>
+  <nav class="menu" id="menu" aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#budget">Budget</a>
+    <a href="#areasServed">Areas Served</a>
+    <a href="#contact">Contact</a>
+    <a class="btn menu-cta" href="tel:+17747077886">Call (774) 707-7886</a>
+  </nav>
+  <a class="btn top-cta" href="tel:+17747077886">Call (774) 707-7886</a>
+</header>
+
+<main>
+ <section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">House cleaning in the Boston area</p>
+    <h1 id="hero-title">A clean home.<br>A little more <em>life.</em></h1>
+    <p class="lead">Come home to a space you can actually enjoy. From regular cleanings to a complete fresh start, we help you find the right clean for your home.</p>
+    <div class="hero-actions">
+      <a href="#quote" class="button">Request your free quote <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="hero-note">
+      <span class="mini-star" aria-hidden="true">✳</span>
+      <p>Your home. Your schedule.<br><strong>Weekly, biweekly, monthly, or just one time.</strong></p>
+    </div>
+  </div>
+
+  <div class="hero-media">
+    <img
+      src="Imagem/segund.jpg"
+      alt="Clean, cozy living room with a leather sofa and hardwood floor"
+      width="480" height="480"
+      loading="eager"
+      decoding="async">
+  </div>
+</section>
+
+<section class="steps" id="how-it-works" aria-labelledby="steps-title">
+  <div class="wrap">
+    <p class="steps-eyebrow">Getting started</p>
+    <h2 id="steps-title">Simple from start to finish</h2>
+
+    <ol class="steps-list">
+      <li>
+        <span class="steps-num" aria-hidden="true">1</span>
+        <h3>Form submitted</h3>
+        <p>You send the form with your information and the details of the service you need. Our team receives your request and gets started right away.</p>
+      </li>
+      <li>
+        <span class="steps-num" aria-hidden="true">2</span>
+        <h3>Request review</h3>
+        <p>Our team carefully reviews the information you sent, evaluates your needs, and prepares the best proposal to meet your expectations.</p>
+      </li>
+      <li>
+        <span class="steps-num" aria-hidden="true">3</span>
+        <h3>Service completed</h3>
+        <p>Once the quote is approved, we carry out the service with care and quality, making sure everything is delivered as agreed.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="quote-section" id="quote" aria-labelledby="quote-title" >
+      <div class="wrap quote-grid" >
+        <div class="quote-copy" id="contact">
+          <p class="eyebrow">Let's make room for you.</p>
+          <h2 id="quote-title">Your next clean<br>starts here.</h2>
+          <p class="quote-description">Tell us a bit about your space. Review your request and send it straight to our team.</p>
+          <div class="contact-block">
+            <span>Call or fill out the form.</span>
+            <a href="tel:+17747077886"> (774) 707-7886 ↗</a>
+            <a class="contact-small" href="sms:+17747077886">Send a text message →</a>
+          </div>
+          <div class="contact-block">
+            <span>Business hours</span>
+            <p>Monday to Saturday,<br>8 AM to 6 PM.</p>
+          </div>
+          <div class="contact-block">
+            <span>Email</span>
+            <a class="contact-small" href="mailto:nvcleaning2@gmail.com">nvcleaning2@gmail.com ↗</a>
+          </div>
+          <p class="response-note">Please allow up to one business day for a reply. Scheduling will be confirmed with our team.</p>
+        </div>
+
+        <div class="quote-panel" id="budget">
+  <div class="form-heading"><span class="step-label">01 / Your details</span><span>No obligation</span></div>
+  <h3>Get your free quote</h3>
+  <p class="form-intro">Just the essentials to get started. <span aria-hidden="true">*</span> Required fields.</p>
+
+  <form id="quote-form" name="quote-form" method="POST" action="/thank-you.html" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="quote-form">
+    <p class="hp" aria-hidden="true">
+      <label>Do not fill out: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+    </p>
+
+    <div class="form-grid">
+      <div>
+        <label for="name">Name *</label>
+        <input id="name" name="name" autocomplete="name" maxlength="100" placeholder="Full name" required>
+      </div>
+      <div>
+        <label for="phone">Phone *</label>
+        <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" maxlength="50"
+               pattern="^[+]?([(][0-9]{1,3}[)][-]?)?([0-9][-]?){3,16}[0-9]$"
+               title="Enter a valid phone number, for example: 7747077886"
+               placeholder="(774) 000-0000" required>
+      </div>
+    </div>
+
+    <div>
+      <label for="email">Email *</label>
+      <input id="email" name="email" type="email" autocomplete="email" maxlength="250" placeholder="you@email.com" required>
+    </div>
+
+    <div>
+      <label for="service">Service *</label>
+      <select id="service" name="service" required>
+        <option value="">Choose your service</option>
+        <option value="Standard Cleaning">Standard cleaning</option>
+        <option value="Deep Cleaning">Deep cleaning</option>
+        <option value="Carpet Cleaning">Carpet cleaning</option>
+        <option value="Commercial Cleaning">Commercial cleaning</option>
+        <option value="Office Cleaning">Office cleaning</option>
+        <option value="Move Out/In Cleaning">Move-out/move-in cleaning</option>
+        <option value="Post Construction">Post-construction</option>
+      </select>
+    </div>
+
+    <div class="form-grid">
+      <div>
+        <label for="bedrooms">Bedrooms *</label>
+        <select id="bedrooms" name="bedrooms" required>
+          <option value="">Select</option>
+          <option value="1 Bed">1 bedroom</option>
+          <option value="2 Beds">2 bedrooms</option>
+          <option value="3 Beds">3 bedrooms</option>
+          <option value="4 Beds">4 bedrooms</option>
+          <option value="5+ Beds">5+ bedrooms</option>
+        </select>
+      </div>
+      <div>
+        <label for="bathrooms">Bathrooms *</label>
+        <select id="bathrooms" name="bathrooms" required>
+          <option value="">Select</option>
+          <option value="1 Bathroom">1 bathroom</option>
+          <option value="2 Bathrooms">2 bathrooms</option>
+          <option value="3 Bathrooms">3 bathrooms</option>
+          <option value="4 Bathrooms">4 bathrooms</option>
+        </select>
+      </div>
+    </div>
+
+    <fieldset class="choice-group">
+      <legend>Frequency *</legend>
+      <label class="choice"><input type="radio" name="frequency" value="One Time" required><span>One time</span></label>
+      <label class="choice"><input type="radio" name="frequency" value="Weekly (20% OFF)"><span>Weekly</span></label>
+      <label class="choice"><input type="radio" name="frequency" value="Biweekly (15% OFF)"><span>Biweekly</span></label>
+      <label class="choice"><input type="radio" name="frequency" value="Monthly (10% OFF)"><span>Monthly</span></label>
+    </fieldset>
+
+    <fieldset class="choice-group">
+      <legend>Pets</legend>
+      <label class="choice"><input type="checkbox" name="pets" value="Dogs"><span>Dogs</span></label>
+      <label class="choice"><input type="checkbox" name="pets" value="Cats"><span>Cats</span></label>
+      <label class="choice"><input type="checkbox" name="pets" value="Other"><span>Other</span></label>
+      <label class="choice"><input type="checkbox" name="pets" value="None"><span>None</span></label>
+    </fieldset>
+
+    <div>
+      <label for="notes">How can we help? *</label>
+      <textarea id="notes" name="notes" rows="3" maxlength="800" required
+        placeholder="Preferred dates, areas that need special attention…"></textarea>
+    </div>
+
+    <button class="button full" type="submit">Send request <span aria-hidden="true">→</span></button>
+    <p class="form-foot">We reply as soon as possible. We only use your information to prepare your quote.</p>
+  </form>
+</div>
+    </section>
+
+  <section class="areas" id="areas" aria-labelledby="areas-title">
+  <div class="areas-inner" id="areasServed">
+    <header class="areas-head">
+      <p class="areas-eyebrow">Areas We Serve</p>
+      <h2 id="areas-title">Close to you,<br><em>across the entire Boston area.</em></h2>
+      <p class="areas-sub">Main Service Areas.</p>
+    </header>
+
+    <ul class="areas-grid">
+      <li><span class="area-num">1</span><span class="area-name">Boston</span></li>
+      <li><span class="area-num">2</span><span class="area-name">Worcester</span></li>
+      <li><span class="area-num">3</span><span class="area-name">Wellesley</span></li>
+      <li><span class="area-num">4</span><span class="area-name">Newton</span></li>
+      <li><span class="area-num">5</span><span class="area-name">Needham</span></li>
+      <li><span class="area-num">6</span><span class="area-name">Natick</span></li>
+      <li><span class="area-num">7</span><span class="area-name">Weston</span></li>
+      <li><span class="area-num">8</span><span class="area-name">Dover</span></li>
+      <li><span class="area-num">9</span><span class="area-name">Wayland</span></li>
+      <li><span class="area-num">10</span><span class="area-name">Sudbury</span></li>
+      <li><span class="area-num">11</span><span class="area-name">Framingham</span></li>
+      <li><span class="area-num">12</span><span class="area-name">Westwood</span></li>
+      <li><span class="area-num">13</span><span class="area-name">Norwood</span></li>
+      <li><span class="area-num">14</span><span class="area-name">Medfield</span></li>
+    </ul>
+
+    <div class="areas-cta">
+      <p>Don't see your city? Get in touch, we may already serve your area.</p>
+      <a href="#budget" class="areas-link">Ask about my city <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="Imagem/nv-cleaning-logo.png" alt="NV Cleaning Services" class="footer-logo" width="120" height="60">
+        <p>House cleaning in the Boston area you can count on. / Your home. Your schedule.</p>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer links">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#budget">Budget</a></li>
+          <li><a href="#areasServed">Areas Served</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul>
+          <li>
+            <a href="tel:+17747077886">
+              <span aria-hidden="true">📞</span> (774) 707-7886
+            </a>
+          </li>
+          <li>
+            <a href="mailto:nvservicecleaning@gmail.com">
+              <span aria-hidden="true">💌</span> nvservicecleaning@gmail.com
+            </a>
+          </li>
+        </ul>
+        <a href="#budget" class="footer-btn">Request a quote <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year">2026</span> NV Cleaning Services. All rights reserved.</p>
+
+      <p class="footer-dev">
+        Developed by
+        <a href="https://www.instagram.com/almirrmatos/" target="_blank" rel="noopener noreferrer">Almir Ramos</a>
+      </p>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+
+  
+</main>
+
+
+
+</body>
+</html>
